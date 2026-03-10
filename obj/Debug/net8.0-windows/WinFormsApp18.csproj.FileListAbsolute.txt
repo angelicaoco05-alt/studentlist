@@ -1,0 +1,8 @@
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.Form1.resources
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.LOG_IN.resources
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.REGISTER.resources
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.csproj.GenerateResource.cache
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.AssemblyInfoInputs.cache
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.AssemblyInfo.cs
+C:\Users\CL2~PC31\source\repos\WinFormsApp18\obj\Debug\net8.0-windows\WinFormsApp18.csproj.CoreCompileInputs.cache
